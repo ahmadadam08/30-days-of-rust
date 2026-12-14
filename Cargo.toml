@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = [
+    "days/day-01",
+    "days/day-02",
+    "days/day-03",
+    "days/day-04",
+    "days/day-05",
+    "days/day-06",
+    "days/day-07",
+    "days/day-08",
+    "days/day-09",
+    "days/day-10",
+    "days/day-11",
+    "days/day-12",
+    "days/day-13",
+    "days/day-14",
+    "days/day-15",
+    "days/day-16",
+    "days/day-17",
+    "days/day-18",
+    "days/day-19",
+    "days/day-20",
+    "days/day-21",
+    "days/day-22",
+    "days/day-23",
+    "days/day-24",
+    "days/day-25",
+    "days/day-26",
+    "days/day-27",
+    "capstone/rustpulse",
+]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.89"
+authors = ["ahmadadam08"]
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1.0"
+axum = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.6", features = ["derive"] }
+csv = "1.4"
+http-body-util = "0.1"
+rayon = "1.12"
+reqwest = { version = "0.13", features = ["json"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+scraper = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1", features = ["full"] }
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.7", features = ["trace", "cors"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
