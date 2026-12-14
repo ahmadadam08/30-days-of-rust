@@ -1,0 +1,6 @@
+[INFO] 2026-12-14T09:00:00Z - scraper engine initialized
+[INFO] 2026-12-14T09:00:02Z - fetching https://example.com/news
+[WARN] 2026-12-14T09:00:04Z - slow response 1400ms from https://example.com/news
+[ERROR] 2026-12-14T09:00:05Z - connection timeout on https://example.org/api
+[INFO] 2026-12-14T09:00:07Z - stored 12 parsed records
+[ERROR] 2026-12-14T09:00:09Z - invalid UTF-8 payload skipped

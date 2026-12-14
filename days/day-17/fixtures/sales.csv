@@ -1,0 +1,7 @@
+order_id,category,quantity,unit_price
+1001,books,2,30.0
+1002,hardware,1,120.0
+1003,books,3,25.0
+1004,software,4,15.0
+1005,hardware,2,50.0
+1006,software,1,40.0
